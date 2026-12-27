@@ -1,0 +1,9 @@
+numpy
+scipy
+pillow
+playwright
+opencv-python-headless
+faster-whisper
+rembg
+onnxruntime
+yt-dlp
