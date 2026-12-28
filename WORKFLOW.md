@@ -17,7 +17,7 @@ Every film lives in its own isolated, sequentially numbered directory (`film_01`
 ├── assets/
 │   ├── color/                              # Canonical color grading pipeline (NO generated LUTs)
 │   │   ├── film_print_grade.py                   # build_film_print_grade(input_label, output_label, lut_path)
-│   │   ├── make_luts.py                    # Generates both LUTs from a formula
+│   │   ├── make_luts.py                    # Generates warm_negative_film.cube
 │   │   ├── warm_negative_film.cube         # Primary 3D LUT
 │   │   ├── print_film_emulation.cube        # Companion Film-Print LUT
 │   │   └── warm_film_node_tree.md

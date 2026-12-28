@@ -32,7 +32,7 @@ All films (`film_01`, `film_02`, ...) MUST use the same color assets, all stored
 
 ### Strictly Banned (Programmatically Blocked by `tools/validate_film_build.py`)
 - **NEVER** run image-to-image color comparison against inspiration videos.
-- **NEVER** invent a new LUT per film or per clip. The two shipped LUTs come from `assets/color/make_luts.py`; to use another look, replace `warm_negative_film.cube` with any Rec.709 `.cube` under the same name.
+- **NEVER** invent a new LUT per film or per clip. To use another look, replace `warm_negative_film.cube` with any Rec.709 `.cube` under the same name.
 - **NEVER** guess or stack extra competing creative FFmpeg `eq` / `colorbalance` / `curves` / `vignette` filters on top of `build_film_print_grade`.
 
 ---
