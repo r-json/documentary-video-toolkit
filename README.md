@@ -104,6 +104,10 @@ tools/               validator, score builder, music analysis, checks
 - The validator can tell that a film is layered, varied and in sync. It cannot tell whether it is good.
 - `scripts/fetch_public_domain_music.py` trusts licence labels typed in by uploaders. **Check who owns a track before you publish with it.**
 
-## Contributing and credits
+## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Fonts, maps and studied projects are credited in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+[MIT](LICENSE). The fonts keep their own SIL Open Font License ([texts](assets/fonts/licenses)), and the map data is public domain. Credits are in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
