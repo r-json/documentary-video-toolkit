@@ -51,6 +51,9 @@ film_*/project/work_*/gphotos_thumbs/
 
 # Shared local media/reference caches & scratch files
 reference_videos/
+
+# Presetpro LUT: free from its source, not ours to pass on
+assets/color/gold_200.cube
 .claude/*
 !.claude/skills
 music/*

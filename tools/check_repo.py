@@ -21,7 +21,7 @@ for f in files:
         if not re.match(r"https?:|mailto:", link) and "film_XX" not in link and not (f.parent / link).exists():
             bad.append(f"{rel}: broken link {link}")
     for path in set(re.findall(r"(?<![\w/])((?:\.agents/skills|assets|tools|docs)/[\w./-]+\.(?:py|md|js|cube|ttf|geojson|topojson))", text)):
-        if not (ROOT / path).exists():
+        if not (ROOT / path).exists() and path != "assets/color/gold_200.cube":   # downloaded by the user
             bad.append(f"{rel}: names a missing file {path}")
 for skill in sorted((ROOT / ".agents/skills").iterdir()):
     m = re.search(r"(?m)^name: (.+)$", (skill / "SKILL.md").read_text(encoding="utf-8"))

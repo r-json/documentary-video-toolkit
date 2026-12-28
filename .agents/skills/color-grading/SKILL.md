@@ -26,6 +26,7 @@ Specialist **Rule 7 (Color)** sub-skill orchestrated by [`documentary-production
 All films (`film_01`, `film_02`, ...) MUST use the same color assets, all stored in **`assets/color/`**:
 - **Primary FFmpeg Pipeline:** `assets/color/film_print_grade.py` → `build_film_print_grade(input_label, output_label, lut_path)`
 - **Primary 3D LUT:** `assets/color/warm_negative_film.cube`
+- **Original look:** if `assets/color/gold_200.cube` (Presetpro, downloaded by the user, see `docs/ATTRIBUTION.md`) is present, `build_film_print_grade` uses it automatically with its own settings. Pass the primary LUT path as usual. Never commit that file.
 - **Companion Film-Print LUT:** `assets/color/print_film_emulation.cube`
 - **DaVinci Resolve Reference:** `assets/color/warm_film_node_tree.md`
 

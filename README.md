@@ -63,6 +63,15 @@ Full API: [layered-motion-engine/SKILL.md](.agents/skills/layered-motion-engine/
 
 The cue sheet lists your own music files, a mood for each, and how each one hands over to the next: a drop to silence, a hit, a reverse swell, ambient cover or a same-key overlap. Twelve paper and pen effects are synthesised, so there is nothing to license. The format is at the top of [`tools/build_score.py`](tools/build_score.py).
 
+## Colour
+
+The original look is built around the **Gold 200 LUT by [Presetpro](https://www.presetpro.com/)** (© 2022 Tim Martin and Presetpro.com). Their terms don't allow passing the file on, so get it from them:
+
+1. Download "Gold 200 LUT" free from [Presetpro's LUT page](https://www.presetpro.com/best-free-luts-lookup-tables-in-2024/).
+2. Save the `.cube` file as `assets/color/gold_200.cube`.
+
+Every grade then uses it, with the original settings. Git ignores the file. Without it, the toolkit uses a similar LUT of its own, so everything still runs.
+
 ## Use it with an agent
 
 `AGENTS.md` holds the rules. `CLAUDE.md` and `.claude/skills` point Claude Code at the same files. On Windows, Git may check out `.claude/skills` as a text file; copy `.agents/skills` there instead.
